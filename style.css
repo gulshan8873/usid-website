@@ -311,5 +311,7 @@ footer{border-top:1px solid rgba(255,255,255,.07)}
 }
 
 
-/* Slightly emphasize the What we do section label */
-.services .section-heading .eyebrow{font-size:.78rem;}
+/* Make the What we do section label clearly readable */
+.services .section-heading .eyebrow{font-size:1.05rem;font-weight:800;letter-spacing:.12em;gap:12px;}
+.services .section-heading .eyebrow span{font-size:1.05rem;color:var(--amber);}
+@media(max-width:720px){.services .section-heading .eyebrow{font-size:1rem;}}

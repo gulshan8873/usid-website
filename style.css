@@ -309,3 +309,7 @@ footer{border-top:1px solid rgba(255,255,255,.07)}
 @media(prefers-reduced-motion:reduce){
   .brand-track{animation:none}
 }
+
+
+/* Slightly emphasize the What we do section label */
+.services .section-heading .eyebrow{font-size:.78rem;}

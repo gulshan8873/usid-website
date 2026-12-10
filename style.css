@@ -192,7 +192,7 @@ footer{display:flex;align-items:center;justify-content:space-between;gap:20px;pa
 }
 .brand-intro{display:none}
 .brand-logos{width:100%;mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
-.brand-set{gap:30px;padding-right:30px}
+.brand-set{gap:24px;padding-right:24px}
 .brand-set a{
   min-width:160px;
   height:56px;
@@ -210,8 +210,8 @@ footer{display:flex;align-items:center;justify-content:space-between;gap:20px;pa
   border:0;
   box-shadow:none;
 }
-.brand-set img{max-width:132px;max-height:38px;height:36px}
-.brand-set span{display:none}
+.brand-set img{display:block;width:34px;height:34px;max-width:34px;max-height:34px;object-fit:contain;flex:0 0 34px}
+.brand-set span{display:block;color:#b8c5d2;font:700 .72rem "Space Grotesk",sans-serif;letter-spacing:.02em;white-space:nowrap}
 
 .services,.projects,.about{
   background:#07111f;
@@ -302,9 +302,9 @@ footer{border-top:1px solid rgba(255,255,255,.07)}
     margin:30px 0 0;
   }
   .brand-rail{padding:19px 12px}
-  .brand-set{gap:18px;padding-right:18px}
-  .brand-set a{min-width:125px;height:48px}
-  .brand-set img{max-width:108px;max-height:30px;height:29px}
+  .brand-set{gap:16px;padding-right:16px}
+  .brand-set a{min-width:150px;height:48px}
+  .brand-set img{width:30px;height:30px;max-width:30px;max-height:30px;flex-basis:30px}
 }
 @media(prefers-reduced-motion:reduce){
   .brand-track{animation:none}
